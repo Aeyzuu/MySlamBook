@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/values/colors.xml -->
+<resources>
+    <!-- Splash & Primary Colors - UPDATED TO MODERN PURPLE -->
+    <color name="splash_background">#6C5CE7</color>
+    <color name="purple_500">#6C5CE7</color>
+    <color name="purple_700">#5849C7</color>
+    <color name="teal_200">#81ECEC</color>
+    <color name="teal_700">#00CEC9</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Social Media Colors -->
+    <color name="facebook_blue">#3B5998</color>
+    <color name="instagram_pink">#E1306C</color>
+    <color name="twitter_blue">#1DA1F2</color>
+
+    <!-- Primary Colors - UPDATED -->
+    <color name="primary">#6C5CE7</color>
+    <color name="primary_color">#6C5CE7</color>
+    <color name="primary_dark">#5849C7</color>
+    <color name="primary_light">#A29BFE</color>
+    <color name="accent">#00CEC9</color>
+    <color name="accent_color">#00CEC9</color>
+
+    <!-- Background Colors - UPDATED FOR BETTER CONTRAST -->
+    <color name="background">#F8F9FA</color>
+    <color name="background_color">#F8F9FA</color>
+    <color name="background_dark">#F0F1F3</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Text Colors - IMPROVED READABILITY -->
+    <color name="primary_text">#2D3436</color>
+    <color name="secondary_text">#636E72</color>
+    <color name="hint_text">#B2BEC3</color>
+    <color name="white_text">#FFFFFF</color>
+
+    <!-- Gender Selection Colors -->
+    <color name="male_color">#74B9FF</color>
+    <color name="male_light">#A29BFE</color>
+    <color name="female_color">#FD79A8</color>
+    <color name="female_light">#FFEAF4</color>
+
+    <!-- Border & Divider Colors - SOFTER -->
+    <color name="border_color">#DFE6E9</color>
+    <color name="border_light">#F0F3F6</color>
+    <color name="divider">#DFE6E9</color>
+
+    <!-- Utility Colors -->
+    <color name="gray">#B2BEC3</color>
+    <color name="light_gray">#F8F9FA</color>
+    <color name="dark_gray">#636E72</color>
+
+    <!-- Status Colors - MODERN & VIBRANT -->
+    <color name="success">#00B894</color>
+    <color name="success_color">#00B894</color>
+    <color name="error">#FF7675</color>
+    <color name="error_color">#FF7675</color>
+    <color name="warning">#FDCB6E</color>
+    <color name="warning_color">#FDCB6E</color>
+    <color name="info">#74B9FF</color>
+
+    <!-- Material Design Colors (for compatibility) -->
+    <color name="colorPrimary">#6C5CE7</color>
+    <color name="colorPrimaryDark">#5849C7</color>
+    <color name="colorAccent">#00CEC9</color>
+
+    <!-- Other Colors -->
+    <color name="transparent">#00000000</color>
+
+    <!-- Additional Colors for Enhanced UI -->
+    <color name="accent_light">#81ECEC</color>
+    <color name="card_elevated">#FFFFFF</color>
+    <color name="overlay">#80000000</color>
+
+    <!-- Avatar Colors -->
+    <color name="avatar_1">#6C5CE7</color>
+    <color name="avatar_2">#00CEC9</color>
+    <color name="avatar_3">#FD79A8</color>
+    <color name="avatar_4">#FDCB6E</color>
+    <color name="avatar_5">#A29BFE</color>
+    <color name="avatar_6">#74B9FF</color>
+</resources>

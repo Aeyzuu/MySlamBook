@@ -1,0 +1,93 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Cute Bear Logo for Slambook App -->
+
+    <!-- Left Ear -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M30,35m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0"/>
+
+    <!-- Inner Left Ear -->
+    <path
+        android:fillColor="#D7CCC8"
+        android:pathData="M30,35m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0"/>
+
+    <!-- Right Ear -->
+    <path
+        android:fillColor="#8D6E63"
+        android:pathData="M78,35m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0"/>
+
+    <!-- Inner Right Ear -->
+    <path
+        android:fillColor="#D7CCC8"
+        android:pathData="M78,35m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0"/>
+
+    <!-- Head -->
+    <path
+        android:fillColor="#A1887F"
+        android:pathData="M54,54m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0"/>
+
+    <!-- Snout/Muzzle -->
+    <path
+        android:fillColor="#D7CCC8"
+        android:pathData="M54,62 Q42,62 38,68 Q38,75 42,78 Q48,82 54,82 Q60,82 66,78 Q70,75 70,68 Q66,62 54,62Z"/>
+
+    <!-- Nose -->
+    <path
+        android:fillColor="#5D4037"
+        android:pathData="M54,66m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0"/>
+
+    <!-- Left Eye -->
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M42,48m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0"/>
+
+    <!-- Left Eye Shine -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43,47m-1.5,0a1.5,1.5 0,1 1,3 0a1.5,1.5 0,1 1,-3 0"/>
+
+    <!-- Right Eye -->
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M66,48m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0"/>
+
+    <!-- Right Eye Shine -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M67,47m-1.5,0a1.5,1.5 0,1 1,3 0a1.5,1.5 0,1 1,-3 0"/>
+
+    <!-- Smile -->
+    <path
+        android:strokeColor="#5D4037"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M44,72 Q54,78 64,72"/>
+
+    <!-- Book in bear's arms (optional - adds slambook theme) -->
+    <path
+        android:fillColor="#FF7043"
+        android:pathData="M38,75 L38,95 L70,95 L70,75 Q54,72 38,75Z"/>
+
+    <!-- Book pages -->
+    <path
+        android:fillColor="#FFF3E0"
+        android:pathData="M40,77 L40,93 L68,93 L68,77 L40,77Z"/>
+
+    <!-- Book spine line -->
+    <path
+        android:strokeColor="#FF5722"
+        android:strokeWidth="1.5"
+        android:pathData="M54,77 L54,93"/>
+
+    <!-- Book lines (pages) -->
+    <path
+        android:strokeColor="#BCAAA4"
+        android:strokeWidth="0.8"
+        android:pathData="M43,82 L51,82 M57,82 L65,82 M43,86 L51,86 M57,86 L65,86 M43,90 L51,90 M57,90 L65,90"/>
+
+</vector>

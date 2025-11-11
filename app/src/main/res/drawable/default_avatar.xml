@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Save this as: res/drawable/default_avatar.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#E3F2FD"
+        android:pathData="M60,60m-60,0a60,60 0,1 1,120 0a60,60 0,1 1,-120 0" />
+
+    <!-- Person Icon -->
+    <group
+        android:translateX="35"
+        android:translateY="30">
+        <!-- Head -->
+        <path
+            android:fillColor="#2196F3"
+            android:pathData="M25,10m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+
+        <!-- Body -->
+        <path
+            android:fillColor="#2196F3"
+            android:pathData="M25,25c-8,0 -20,4 -20,12v8h40v-8c0,-8 -12,-12 -20,-12z" />
+    </group>
+</vector>

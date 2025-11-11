@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:backgroundTint="@color/card_background"
+    android:foreground="@drawable/ripple_effect"
+    app:cardCornerRadius="50dp"
+    app:cardElevation="2dp"
+    app:strokeColor="@color/border_light"
+    app:strokeWidth="2dp">
+
+    <FrameLayout
+        android:layout_width="80dp"
+        android:layout_height="80dp">
+
+        <!-- Gradient Background -->
+        <View
+            android:id="@+id/gradientBackground"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_avatar_circle"
+            android:visibility="gone" />
+
+        <!-- Avatar Image -->
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/iconImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:padding="4dp"
+            app:shapeAppearanceOverlay="@style/CircleImageView"
+            tools:src="@drawable/avatar_1" />
+
+        <!-- Selection Indicator with gradient background -->
+        <FrameLayout
+            android:id="@+id/selectionIndicatorContainer"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_gravity="bottom|end"
+            android:layout_margin="2dp"
+            android:background="@drawable/bg_avatar_circle"
+            android:visibility="gone">
+
+            <ImageView
+                android:id="@+id/selectionIndicator"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_check_circle"
+                android:contentDescription="Selected"
+                app:tint="@color/white" />
+
+        </FrameLayout>
+
+    </FrameLayout>
+
+</com.google.android.material.card.MaterialCardView>

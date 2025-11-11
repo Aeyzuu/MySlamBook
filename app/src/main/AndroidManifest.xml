@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MySlambook"
+        tools:targetApi="31">
+
+        <!-- Splash Activity (Launch Activity) -->
+        <activity
+            android:name="com.myslambook.activities.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.MySlambook.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Home Activity -->
+        <activity
+            android:name="com.myslambook.activities.HomeActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MySlambook.NoActionBar" />
+
+        <!-- Create Slambook Activity -->
+        <activity
+            android:name="com.myslambook.activities.CreateSlambookActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MySlambook.NoActionBar" />
+
+        <!-- View Slambooks Activity -->
+        <activity
+            android:name="com.myslambook.activities.ViewSlambooksActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MySlambook.NoActionBar" />
+
+        <!-- Slambook Detail Activity -->
+        <activity
+            android:name="com.myslambook.activities.SlambookDetailActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MySlambook.NoActionBar" />
+
+        <!-- Personal Details Activities -->
+        <activity
+            android:name="com.myslambook.activities.PersonalDetailsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MySlambook.NoActionBar" />
+
+        <activity
+            android:name="com.myslambook.activities.PersonalDetails2Activity"
+            android:exported="false"
+            android:theme="@style/Theme.MySlambook.NoActionBar" />
+
+        <activity
+            android:name="com.myslambook.activities.PersonalDetails3Activity"
+            android:exported="false"
+            android:theme="@style/Theme.MySlambook.NoActionBar" />
+
+        <activity
+            android:name="com.myslambook.activities.AvatarSelectionActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MySlambook.NoActionBar" />
+
+        <!-- Entry Details Activity -->
+        <activity
+            android:name="com.myslambook.activities.EntryDetailsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MySlambook.NoActionBar" />
+
+        <!-- Hobbies Activity -->
+        <activity
+            android:name="com.myslambook.activities.HobbiesActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MySlambook.NoActionBar" />
+
+        <!-- Favorites Activity -->
+        <activity
+            android:name="com.myslambook.activities.FavoritesActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MySlambook.NoActionBar" />
+
+        <!-- Questions Activity -->
+        <activity
+            android:name="com.myslambook.activities.QuestionsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MySlambook.NoActionBar" />
+
+    </application>
+
+</manifest>

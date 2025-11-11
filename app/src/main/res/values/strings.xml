@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">MySlamBook</string>
+
+    <string name="slambook_icon">Slambook icon</string>
+    <string name="avatar">Avatar</string>
+
+    <!-- Other useful strings for the adapters -->
+    <string name="entry_count_format">%d %s</string>
+    <string name="entry">entry</string>
+    <string name="entries">entries</string>
+    <string name="age_format">%d yrs</string>
+    <string name="created_date_format">Created: %s</string>
+
+    <!-- Content Descriptions -->
+    <string name="category_icon">Category icon</string>
+    <string name="hobby_icon">Hobby icon</string>
+    <string name="add_icon">Add icon</string>
+    <string name="delete_icon">Delete icon</string>
+
+    <!-- Dialog Strings -->
+    <string name="add_favorite">Add Favorite</string>
+    <string name="add_hobby">Add New Hobby</string>
+    <string name="enter_item">Enter item</string>
+    <string name="add_to_list">Add to List</string>
+    <string name="your_list">Your List:</string>
+    <string name="no_items_added">No items added yet</string>
+    <string name="cancel">Cancel</string>
+    <string name="done">Done</string>
+    <string name="add_hobby_button">Add Hobby</string>
+
+    <!-- Hobby Dialog -->
+    <string name="hobby_hint">e.g., Reading, Gaming, Cooking</string>
+    <string name="hobby_description">Enter a hobby you enjoy doing in your free time</string>
+
+    <!-- Validation Messages -->
+    <string name="please_enter_item">Please enter an item</string>
+    <string name="please_enter_hobby">Please enter a hobby</string>
+    <string name="item_already_exists">Item already exists</string>
+
+    <!-- Categories -->
+    <string name="movies">Movies</string>
+    <string name="music">Music</string>
+    <string name="colors">Colors</string>
+    <string name="books">Books</string>
+    <string name="sports">Sports</string>
+</resources>
